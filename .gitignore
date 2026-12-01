@@ -8,3 +8,12 @@ __pycache__/
 
 # Local authorship audit; do not publish screening notes.
 /outputs/authorship-cleanup-20261023/
+
+# Local course review and handover, including original archive paths.
+/outputs/课程资料复核-20261202/
+/work/20261202-audit/
+/项目记忆.md
+/work/整改-20261202/
+/outputs/课程资料整改-20261202/
+/outputs/待确认公开-20261202/
+/归档.zip
